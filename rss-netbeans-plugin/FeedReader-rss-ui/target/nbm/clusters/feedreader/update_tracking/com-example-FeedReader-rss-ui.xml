@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><module codename="com.example.FeedReader.rss.ui">
+    <module_version install_time="1765548286329" last="true" origin="installer" specification_version="1.0">
+        <file crc="3574372442" name="config/Modules/com-example-FeedReader-rss-ui.xml"/>
+        <file crc="631444827" name="modules/com-example-FeedReader-rss-ui.jar"/>
+    </module_version>
+</module>

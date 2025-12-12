@@ -1,0 +1,26 @@
+[versions]
+rome = "2.1.0"
+romeFetcher = "1.19.0"
+jackson = "2.18.0"
+picocli = "4.7.6"
+flatlaf = "3.4"
+miglayout = "11.4.2"
+slf4j = "2.0.16"
+logback = "1.5.12"
+junit = "5.11.0"
+assertj = "3.26.0"
+mockito = "5.14.0"
+
+[libraries]
+rome = { module = "com.rometools:rome", version.ref = "rome" }
+rome-fetcher = { module = "com.rometools:rome-fetcher", version.ref = "romeFetcher" }
+jackson-databind = { module = "com.fasterxml.jackson.core:jackson-databind", version.ref = "jackson" }
+jackson-jsr310 = { module = "com.fasterxml.jackson.datatype:jackson-datatype-jsr310", version.ref = "jackson" }
+picocli = { module = "info.picocli:picocli", version.ref = "picocli" }
+flatlaf = { module = "com.formdev:flatlaf", version.ref = "flatlaf" }
+miglayout-swing = { module = "com.miglayout:miglayout-swing", version.ref = "miglayout" }
+slf4j-api = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }
+logback = { module = "ch.qos.logback:logback-classic", version.ref = "logback" }
+junit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version.ref = "junit" }
+assertj = { module = "org.assertj:assertj-core", version.ref = "assertj" }
+mockito-core = { module = "org.mockito:mockito-core", version.ref = "mockito" }

@@ -1,0 +1,19 @@
+Manifest-Version: 1.0
+OpenIDE-Module-Localizing-Bundle: com/example/rss/ui/contract/Bundle.p
+ roperties
+OpenIDE-Module-Specification-Version: 1.0
+OpenIDE-Module-Implementation-Version: 1.0-20251212
+OpenIDE-Module-Build-Version: 202512121404
+OpenIDE-Module: com.example.rss.ui.contract.wrapper
+OpenIDE-Module-Public-Packages: com.example.rss.ui.**
+OpenIDE-Module-Requires: org.openide.modules.ModuleFormat1
+OpenIDE-Module-Display-Category: com.example
+OpenIDE-Module-Name: rss-ui-contract-wrapper
+OpenIDE-Module-Short-Description: <undefined>
+OpenIDE-Module-Long-Description: <undefined>
+X-Class-Path: ext/com.example.rss-ui-contract-wrapper/com-example-rss/
+ rss-ui-contract.jar
+Maven-Class-Path: com.example.rss:rss-ui-contract:1.0.0-SNAPSHOT
+OpenIDE-Module-Module-Dependencies: org.netbeans.api.annotations.commo
+ n/1 > 1.58, com.example.rss.core.wrapper > 1.0
+

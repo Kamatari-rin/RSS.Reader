@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><module codename="com.example.rss.infra.wrapper">
+    <module_version install_time="1765548285147" last="true" origin="installer" specification_version="1.0">
+        <file crc="4019214311" name="config/Modules/com-example-rss-infra-wrapper.xml"/>
+        <file crc="2388890021" name="modules/com-example-rss-infra-wrapper.jar"/>
+        <file crc="3985255397" name="modules/ext/com.example.rss-infra-wrapper/ch-qos-logback/logback-classic.jar"/>
+        <file crc="953472458" name="modules/ext/com.example.rss-infra-wrapper/ch-qos-logback/logback-core.jar"/>
+        <file crc="2773773205" name="modules/ext/com.example.rss-infra-wrapper/com-example-rss/rss-infra.jar"/>
+        <file crc="1510975319" name="modules/ext/com.example.rss-infra-wrapper/com-fasterxml-jackson-core/jackson-annotations.jar"/>
+        <file crc="1055314030" name="modules/ext/com.example.rss-infra-wrapper/com-fasterxml-jackson-core/jackson-core.jar"/>
+        <file crc="161555681" name="modules/ext/com.example.rss-infra-wrapper/com-fasterxml-jackson-core/jackson-databind.jar"/>
+        <file crc="1597026370" name="modules/ext/com.example.rss-infra-wrapper/com-fasterxml-jackson-datatype/jackson-datatype-jsr310.jar"/>
+        <file crc="758963467" name="modules/ext/com.example.rss-infra-wrapper/com-rometools/rome-fetcher.jar"/>
+        <file crc="1313064188" name="modules/ext/com.example.rss-infra-wrapper/com-rometools/rome-utils.jar"/>
+        <file crc="141907310" name="modules/ext/com.example.rss-infra-wrapper/com-rometools/rome.jar"/>
+        <file crc="2758999489" name="modules/ext/com.example.rss-infra-wrapper/commons-codec/commons-codec.jar"/>
+        <file crc="1640872803" name="modules/ext/com.example.rss-infra-wrapper/commons-httpclient/commons-httpclient.jar"/>
+        <file crc="3420158953" name="modules/ext/com.example.rss-infra-wrapper/commons-logging/commons-logging.jar"/>
+        <file crc="3694458392" name="modules/ext/com.example.rss-infra-wrapper/org-jdom/jdom2.jar"/>
+        <file crc="856237794" name="modules/ext/com.example.rss-infra-wrapper/org-slf4j/slf4j-api.jar"/>
+    </module_version>
+</module>

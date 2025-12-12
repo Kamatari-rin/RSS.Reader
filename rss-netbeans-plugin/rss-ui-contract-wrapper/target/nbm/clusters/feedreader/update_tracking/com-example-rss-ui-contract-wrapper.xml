@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><module codename="com.example.rss.ui.contract.wrapper">
+    <module_version install_time="1765548285362" last="true" origin="installer" specification_version="1.0">
+        <file crc="2236280147" name="config/Modules/com-example-rss-ui-contract-wrapper.xml"/>
+        <file crc="4284196050" name="modules/com-example-rss-ui-contract-wrapper.jar"/>
+        <file crc="2249910689" name="modules/ext/com.example.rss-ui-contract-wrapper/com-example-rss/rss-ui-contract.jar"/>
+    </module_version>
+</module>

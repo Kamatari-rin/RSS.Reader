@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><module codename="com.example.rss.core.wrapper">
+    <module_version install_time="1765548284656" last="true" origin="installer" specification_version="1.0">
+        <file crc="1886678371" name="config/Modules/com-example-rss-core-wrapper.xml"/>
+        <file crc="3054755651" name="modules/com-example-rss-core-wrapper.jar"/>
+        <file crc="4151691059" name="modules/ext/com.example.rss-core-wrapper/com-example-rss/rss-core.jar"/>
+    </module_version>
+</module>

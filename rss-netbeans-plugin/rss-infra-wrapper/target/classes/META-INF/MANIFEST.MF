@@ -1,0 +1,43 @@
+Manifest-Version: 1.0
+OpenIDE-Module-Localizing-Bundle: com/example/rss/infra/Bundle.propert
+ ies
+OpenIDE-Module-Specification-Version: 1.0
+OpenIDE-Module-Implementation-Version: 1.0-20251212
+OpenIDE-Module-Build-Version: 202512121404
+OpenIDE-Module: com.example.rss.infra.wrapper
+OpenIDE-Module-Public-Packages: com.example.rss.infra.ai.*, com.exampl
+ e.rss.infra.fetcher.*, com.example.rss.infra.repository.*, com.exampl
+ e.rss.infra.settings.*, com.example.rss.infra.event.*
+OpenIDE-Module-Requires: org.openide.modules.ModuleFormat1
+OpenIDE-Module-Display-Category: com.example
+OpenIDE-Module-Name: rss-infra-wrapper
+OpenIDE-Module-Short-Description: <undefined>
+OpenIDE-Module-Long-Description: <undefined>
+X-Class-Path: ext/com.example.rss-infra-wrapper/com-example-rss/rss-in
+ fra.jar ext/com.example.rss-infra-wrapper/com-rometools/rome.jar ext/
+ com.example.rss-infra-wrapper/com-rometools/rome-utils.jar ext/com.ex
+ ample.rss-infra-wrapper/org-jdom/jdom2.jar ext/com.example.rss-infra-
+ wrapper/com-rometools/rome-fetcher.jar ext/com.example.rss-infra-wrap
+ per/commons-httpclient/commons-httpclient.jar ext/com.example.rss-inf
+ ra-wrapper/commons-logging/commons-logging.jar ext/com.example.rss-in
+ fra-wrapper/commons-codec/commons-codec.jar ext/com.example.rss-infra
+ -wrapper/com-fasterxml-jackson-core/jackson-databind.jar ext/com.exam
+ ple.rss-infra-wrapper/com-fasterxml-jackson-core/jackson-annotations.
+ jar ext/com.example.rss-infra-wrapper/com-fasterxml-jackson-core/jack
+ son-core.jar ext/com.example.rss-infra-wrapper/com-fasterxml-jackson-
+ datatype/jackson-datatype-jsr310.jar ext/com.example.rss-infra-wrappe
+ r/org-slf4j/slf4j-api.jar ext/com.example.rss-infra-wrapper/ch-qos-lo
+ gback/logback-classic.jar ext/com.example.rss-infra-wrapper/ch-qos-lo
+ gback/logback-core.jar
+Maven-Class-Path: com.example.rss:rss-infra:1.0.0-SNAPSHOT com.rometoo
+ ls:rome:2.1.0 com.rometools:rome-utils:2.1.0 org.jdom:jdom2:2.0.6.1 c
+ om.rometools:rome-fetcher:1.19.0 commons-httpclient:commons-httpclien
+ t:3.1 commons-logging:commons-logging:1.0.4 commons-codec:commons-cod
+ ec:1.2 com.fasterxml.jackson.core:jackson-databind:2.18.0 com.fasterx
+ ml.jackson.core:jackson-annotations:2.18.0 com.fasterxml.jackson.core
+ :jackson-core:2.18.0 com.fasterxml.jackson.datatype:jackson-datatype-
+ jsr310:2.18.0 org.slf4j:slf4j-api:2.0.16 ch.qos.logback:logback-class
+ ic:1.5.12 ch.qos.logback:logback-core:1.5.12
+OpenIDE-Module-Module-Dependencies: org.netbeans.api.annotations.commo
+ n/1 > 1.58, com.example.rss.core.wrapper > 1.0
+

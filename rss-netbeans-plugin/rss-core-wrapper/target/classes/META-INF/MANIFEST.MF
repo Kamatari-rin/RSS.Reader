@@ -1,0 +1,22 @@
+Manifest-Version: 1.0
+OpenIDE-Module-Localizing-Bundle: com/example/rss/core/Bundle.properti
+ es
+OpenIDE-Module-Specification-Version: 1.0
+OpenIDE-Module-Implementation-Version: 1.0-20251212
+OpenIDE-Module-Build-Version: 202512121404
+OpenIDE-Module: com.example.rss.core.wrapper
+OpenIDE-Module-Public-Packages: com.example.rss.core.domain.*, com.exa
+ mple.rss.core.application.ai.*, com.example.rss.core.application.cate
+ gory.*, com.example.rss.core.application.feed.*, com.example.rss.core
+ .port.*, com.example.rss.core.event.*
+OpenIDE-Module-Requires: org.openide.modules.ModuleFormat1
+OpenIDE-Module-Display-Category: com.example
+OpenIDE-Module-Name: rss-core-wrapper
+OpenIDE-Module-Short-Description: <undefined>
+OpenIDE-Module-Long-Description: <undefined>
+X-Class-Path: ext/com.example.rss-core-wrapper/com-example-rss/rss-cor
+ e.jar
+Maven-Class-Path: com.example.rss:rss-core:1.0.0-SNAPSHOT
+OpenIDE-Module-Module-Dependencies: org.netbeans.api.annotations.commo
+ n/1 > 1.58
+

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><module codename="com.example.FeedReader.sample">
+    <module_version install_time="1765548284532" last="true" origin="installer" specification_version="1.0">
+        <file crc="908953012" name="config/Modules/com-example-FeedReader-sample.xml"/>
+        <file crc="2828295833" name="modules/com-example-FeedReader-sample.jar"/>
+    </module_version>
+</module>

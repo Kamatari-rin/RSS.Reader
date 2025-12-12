@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><module codename="com.example.FeedReader.branding">
+    <module_version install_time="1765548283817" last="true" origin="installer" specification_version="1.0">
+        <file crc="923518363" name="config/Modules/com-example-FeedReader-branding.xml"/>
+        <file crc="2542866208" name="core/locale/core_feedreader.jar"/>
+        <file crc="2167748734" name="modules/com-example-FeedReader-branding.jar"/>
+        <file crc="3886233984" name="modules/locale/org-netbeans-core-windows_feedreader.jar"/>
+        <file crc="1250442860" name="modules/locale/org-netbeans-core_feedreader.jar"/>
+    </module_version>
+</module>
